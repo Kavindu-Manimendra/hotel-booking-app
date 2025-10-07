@@ -6,7 +6,6 @@ import org.code.backend.exception.PhotoRetrievalException;
 import org.code.backend.exception.ResourceNotFoundException;
 import org.code.backend.model.BookedRoom;
 import org.code.backend.model.Room;
-import org.code.backend.response.BookingResponse;
 import org.code.backend.response.RoomResponse;
 import org.code.backend.service.BookingService;
 import org.code.backend.service.IRoomService;
@@ -26,7 +25,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-@CrossOrigin("http://localhost:5173")
+@CrossOrigin("*")
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/rooms")
